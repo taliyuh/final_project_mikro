@@ -41,7 +41,7 @@ typedef struct {
 } PID_Control_t;
 
 /**
- * @brief Initializes the PID controller.
+ * @brief Initialises the PID controller.
  */
 void PID_Init(void);
 

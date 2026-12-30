@@ -26,7 +26,7 @@ PID_Params_t pid_params = {
 PID_Control_t pid_controller;
 
 /**
- * @brief Initializes the PID controller.
+ * @brief Initialises the PID controller.
  */
 void PID_Init(void) {
     pid_controller.target_temperature = 0.0f;

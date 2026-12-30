@@ -8,16 +8,16 @@ from datetime import datetime
 port = 'COM8'
 baud_rate = 115200
 
-# Initialize the serial port
+# Initialise the serial port
 ser = serial.Serial(port, baud_rate, timeout=1)
-time.sleep(2)  # Give some time for the serial connection to initialize
+time.sleep(2)  # Give some time for the serial connection to initialise
 
 # Data lists to store timestamps and received values
 time_data = []
 value_data = []
 
 def init_timeline_plot():
-    """Initialize the timeline plot."""
+    """Initialise the timeline plot."""
     plt.ion()  # Turn on interactive mode
     plt.figure(figsize=(12, 6))
     plt.xlabel("Timestamp [ms]")
@@ -35,7 +35,7 @@ def update_timeline_plot(timestamp, value):
     plt.draw()
     plt.pause(0.01)  # Small pause to allow the plot to update
 
-# Initialize the plot
+# Initialise the plot
 init_timeline_plot()
 
 # Send the initial message
